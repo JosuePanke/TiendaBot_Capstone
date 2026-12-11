@@ -1,0 +1,4 @@
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702941.086}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702941.087}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702941.089}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702941.091}

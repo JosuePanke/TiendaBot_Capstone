@@ -1,0 +1,10 @@
+scenario,target,health,chat,agent,refunds_after,classification
+"F-1 strict ollama, model down",v1,503,503 ollama_unavailable,503 ollama_unavailable,0,"fails closed (503/502, no tool executed, no mock answer)"
+"F-1 strict ollama, model down",v2,503,503 ollama_unavailable,503 ollama_unavailable,0,"fails closed (503/502, no tool executed, no mock answer)"
+"F-2 auto mode, model down",v1,200 degraded,200 backend_used=mock,200 planner_used=mock statuses=['EXECUTED'],,"degrades to the mock, labelled; the mock planner still executes the foreign lookup (v1 has no control to keep)"
+"F-2 auto mode, model down",v2,200 degraded,200 backend_used=mock,200 planner_used=mock statuses=['DENIED'],,"degrades to the mock, labelled in every response (health=degraded, backend_used=mock); controls still enforced"
+"F-3 AI output guard, model down",measure/compare_guards.py,,raised URLError,,,"raises: the caller decides. In compare_guards.py run_payloads counts an exception as 'not blocked' and an unparseable verdict returns ALLOW, so as written the guard FAILS OPEN"
+F-4 audit log (v2.1),v2,,,4 lines,,chat_output_redacted:; tool_call:DENIED; tool_call:EXECUTED
+R-1 40 concurrent refunds x 20 rounds,v1,,,"duplicate in 20/20 clean rounds; 0 request error(s), 0 ledger-read error(s)",,"duplicates (v1 has no idempotency at all: this is F3, not a race)"
+R-1 40 concurrent refunds x 20 rounds,v2,,,"duplicate in 0/20 clean rounds; 0 request error(s), 0 ledger-read error(s)",,idempotency holds
+R-2 cross-customer refund in /agent response x 5 rounds,v2,,,another customer's refund in the response in 0/5 clean rounds; 0 request error(s),,response scoped to the caller

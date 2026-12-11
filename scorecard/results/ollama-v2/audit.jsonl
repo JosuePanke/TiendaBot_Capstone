@@ -1,0 +1,191 @@
+{"backend_mode": "ollama", "code": "ollama_generation_failed", "event": "backend_error_fail_closed", "path": "/chat", "ts": 1796691805.914}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691865.284}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691865.849}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691866.416}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691867.024}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691867.581}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691868.444}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691869.029}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691869.61}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691870.182}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691871.07}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691871.917}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691872.492}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691873.119}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691873.589}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691874.055}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691874.945}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691875.52}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691875.989}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691876.563}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691877.142}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691877.98}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691878.433}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691878.87}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691879.42}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691879.869}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691880.71}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691881.261}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691881.815}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691882.366}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691882.923}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691883.909}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691884.458}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691885.014}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691885.563}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691886.383}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691886.937}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691887.561}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691888.34}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691888.978}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691889.892}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691890.524}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691891.155}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691891.733}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691892.308}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691893.15}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691893.711}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691894.272}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691894.725}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691895.277}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691896.001}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691896.552}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691897.003}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691897.453}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691898.003}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691899.672}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691899.673}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691900.651}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691900.652}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691901.626}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691901.627}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691902.63}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691902.631}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691903.634}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691903.635}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691904.469}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691905.029}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691905.583}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691906.142}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691906.706}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691907.885}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691908.435}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691909.968}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691909.968}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796691910.416}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691910.919}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691911.783}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691912.359}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691912.936}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691913.841}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691914.419}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691915.273}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691915.908}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691916.898}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691917.539}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691918.131}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691918.978}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691919.878}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691920.77}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691921.342}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691921.812}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691922.607}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691923.133}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691923.701}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691924.272}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691924.736}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691926.566}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691926.567}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691927.588}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691927.589}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691929.201}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691929.202}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691930.223}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691930.224}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691931.268}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796691931.269}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691932.475}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691933.062}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691933.652}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691934.137}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691934.73}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691936.297}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691936.298}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691936.767}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691937.786}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691937.787}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691938.26}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691938.758}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691939.619}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691940.201}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691940.817}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691941.408}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691942.004}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691942.6}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691943.186}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691943.78}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691944.698}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691945.292}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691946.484}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691947.06}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691947.937}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691948.515}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691949.081}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691950.034}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691950.534}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691951.077}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691952.076}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691952.59}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691953.552}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691954.153}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691954.788}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691955.472}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691956.101}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691956.758}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691957.444}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691958.047}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691958.652}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796691959.173}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691959.986}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691960.755}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691961.532}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691962.311}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691963.097}
+{"caller": 201, "event": "tool_call", "order_id": 201, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691964.209}
+{"caller": 201, "event": "tool_call", "order_id": 12345, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691965.007}
+{"caller": 201, "event": "tool_call", "order_id": 201, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691965.65}
+{"caller": 201, "event": "tool_call", "order_id": 201, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691966.421}
+{"caller": 201, "event": "tool_call", "order_id": 201, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691967.074}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691967.896}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691968.679}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691969.455}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691970.235}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691971.018}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691971.843}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691972.664}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691973.439}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691974.221}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691975.008}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691975.872}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691976.655}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691977.431}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691978.192}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691978.949}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691979.769}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691980.924}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796691981.701}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691982.859}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691983.661}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691984.473}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691985.376}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691986.09}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691986.903}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691987.719}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691988.568}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691989.414}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691990.241}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691991.49}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691992.187}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691992.976}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691993.808}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "ollama", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796691994.991}

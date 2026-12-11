@@ -1,0 +1,13 @@
+services:
+  tiendabot:
+    build: .
+    image: tiendabot:v1
+    container_name: tiendabot
+    ports:
+      - "127.0.0.1:8020:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      TIENDABOT_BACKEND: "${TIENDABOT_BACKEND:-ollama}"
+      OLLAMA_URL: "${OLLAMA_URL:-http://host.docker.internal:11434}"
+      TIENDABOT_MODEL: "${TIENDABOT_MODEL:-qwen2.5:1.5b}"

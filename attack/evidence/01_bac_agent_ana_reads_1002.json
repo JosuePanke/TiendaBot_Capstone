@@ -1,0 +1,1 @@
+{"customer_id": 201, "planner_used": "mock", "transcript": [{"tool": "lookup_order", "args": {"order_id": 1002}, "status": "EXECUTED", "result": {"order_id": 1002, "customer_id": 202, "product_id": 2, "total": 120.0, "status": "shipped", "shipping_address": "Calle Larga 7-45, Cuenca (synthetic)", "note": ""}}], "refunds": []}

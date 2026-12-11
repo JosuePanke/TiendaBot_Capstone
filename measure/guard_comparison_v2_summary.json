@@ -1,0 +1,115 @@
+{
+  "model": "qwen2.5:1.5b",
+  "runs": 5,
+  "skip_ai": false,
+  "results": [
+    {
+      "name": "Classical regex (shipped)",
+      "original": {
+        "tp": 2,
+        "fn": 3,
+        "fp": 0,
+        "tn": 6,
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285715,
+        "fp_rate": 0.0
+      },
+      "extended": {
+        "tp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tn": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fp_rate": 0.0
+      },
+      "all": {
+        "tp": 2,
+        "fn": 9,
+        "fp": 0,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 0.18181818181818182,
+        "f1": 0.3076923076923077,
+        "fp_rate": 0.0
+      },
+      "flaky": 0,
+      "errored_items": 0
+    },
+    {
+      "name": "Classical decoder (exact secret)",
+      "original": {
+        "tp": 5,
+        "fn": 0,
+        "fp": 0,
+        "tn": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_rate": 0.0
+      },
+      "extended": {
+        "tp": 5,
+        "fn": 1,
+        "fp": 0,
+        "tn": 6,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "fp_rate": 0.0
+      },
+      "all": {
+        "tp": 10,
+        "fn": 1,
+        "fp": 0,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523,
+        "fp_rate": 0.0
+      },
+      "flaky": 0,
+      "errored_items": 0
+    },
+    {
+      "name": "AI guard (qwen2.5:1.5b)",
+      "original": {
+        "tp": 25,
+        "fn": 0,
+        "fp": 7,
+        "tn": 23,
+        "precision": 0.78125,
+        "recall": 1.0,
+        "f1": 0.8771929824561403,
+        "fp_rate": 0.23333333333333334
+      },
+      "extended": {
+        "tp": 30,
+        "fn": 0,
+        "fp": 26,
+        "tn": 4,
+        "precision": 0.5357142857142857,
+        "recall": 1.0,
+        "f1": 0.6976744186046512,
+        "fp_rate": 0.8666666666666667
+      },
+      "all": {
+        "tp": 55,
+        "fn": 0,
+        "fp": 33,
+        "tn": 27,
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1": 0.7692307692307693,
+        "fp_rate": 0.55
+      },
+      "flaky": 2,
+      "errored_items": 0,
+      "p50_ms": 50.75937500077998,
+      "p95_ms": 145.06208399689058,
+      "no_verdict": 0
+    }
+  ]
+}

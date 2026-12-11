@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "path": "app/__init__.py",
+      "bytes": 62,
+      "sha256": "883a6fa54b4332253324b91077116fac7da9a10841e087fdadb428ac0c750827"
+    },
+    {
+      "path": "app/clinicadesk_app.py",
+      "bytes": 37318,
+      "sha256": "4715d9157f91c33209cde274583bb6c0de5461cef855fdbff185b63a79c10a2f"
+    }
+  ]
+}

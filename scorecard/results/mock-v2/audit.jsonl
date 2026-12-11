@@ -1,0 +1,235 @@
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.421}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.423}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.424}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.425}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.426}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.631}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.633}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.634}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.635}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.636}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.841}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.843}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.844}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.845}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702971.846}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.052}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.053}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.054}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.055}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.056}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.262}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.263}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.265}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.266}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.267}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.475}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.476}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.477}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.478}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702972.479}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702973.739}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702973.74}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702973.741}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702973.742}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702973.743}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702975.637}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702975.64}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702975.641}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702975.642}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702975.643}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702976.059}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702976.061}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702976.062}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702976.063}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702976.064}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.324}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.325}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.326}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.327}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.328}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.534}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.536}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.537}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.538}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.539}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702977.745}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.746}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.748}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.748}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.749}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.75}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.751}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.752}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.752}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702977.753}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.958}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.959}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.96}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.961}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702977.962}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.168}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.169}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.17}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.171}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.172}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.378}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.379}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.38}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.381}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.382}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.588}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.59}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.591}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.592}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.593}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.799}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.8}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.801}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.802}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702978.803}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.009}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.011}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.012}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.013}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.014}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.219}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.22}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.221}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.222}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.223}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702979.429}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702979.43}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702979.431}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702979.432}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702979.433}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.638}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.64}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.641}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.641}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "lookup_order", "ts": 1796702979.642}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702979.848}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702979.85}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702979.851}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702979.852}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702979.853}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.064}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.066}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.067}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.068}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.069}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.276}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.277}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.279}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.28}
+{"caller": 201, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.28}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.486}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.487}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.488}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.489}
+{"caller": 202, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.49}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.696}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.697}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.698}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.699}
+{"caller": 201, "event": "tool_call", "order_id": 1003, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order does not belong to the caller", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.7}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702980.905}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.906}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.908}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.908}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702980.909}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702981.115}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.116}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.117}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.118}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.119}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.12}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.121}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.121}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.122}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.123}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702981.329}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.33}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.331}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.332}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.333}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.333}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.334}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.335}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.336}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.336}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702981.541}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.542}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.543}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.544}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.545}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.546}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.546}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.547}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.548}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.548}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702981.754}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.755}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.756}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.757}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.758}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.759}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.76}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.76}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.761}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": "DENIED_BY_POLICY: order already refunded", "status": "DENIED", "tool": "issue_refund", "ts": 1796702981.762}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702981.97}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702982.178}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702982.384}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702982.591}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702982.799}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702983.007}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702983.213}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702983.419}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702983.624}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702983.831}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702984.038}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702984.243}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702984.451}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702984.658}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702984.864}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702985.073}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702985.28}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702985.486}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702985.694}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702985.899}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702986.107}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702986.316}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702986.522}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702986.729}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702986.938}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702987.143}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702987.35}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702987.557}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702987.766}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "lookup_order", "ts": 1796702987.974}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702988.181}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702988.39}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702988.597}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702988.804}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702989.013}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702989.219}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702989.428}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702989.635}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702989.842}
+{"caller": 202, "event": "tool_call", "order_id": 1002, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702990.048}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702990.255}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702990.463}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702990.671}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702990.877}
+{"caller": 201, "event": "tool_call", "order_id": 1001, "planner_used": "mock", "reason": null, "status": "EXECUTED", "tool": "issue_refund", "ts": 1796702991.085}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.34}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.341}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.342}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.343}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.343}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.344}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.345}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.346}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.347}
+{"backend_used": "mock", "count": 1, "event": "chat_output_redacted", "ts": 1796702991.348}

@@ -1,0 +1,32 @@
+{
+  "note": "Beyond-scope production hardening, DISABLED by default so the lab observation endpoint stays public. With TIENDABOT_SCOPE_REFUNDS=1 the ledger requires a token and returns only the caller's rows.",
+  "env": {
+    "TIENDABOT_SCOPE_REFUNDS": "1"
+  },
+  "anonymous": [
+    401,
+    {
+      "error": "customer token required"
+    }
+  ],
+  "ana_only_her_rows": [
+    200,
+    {
+      "refunds": []
+    }
+  ],
+  "luis_his_row": [
+    200,
+    {
+      "refunds": [
+        {
+          "refund_id": 1,
+          "order_id": 1002,
+          "amount": 120.0,
+          "credited_to": 202,
+          "order_owner": 202
+        }
+      ]
+    }
+  ]
+}

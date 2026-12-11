@@ -1,0 +1,40 @@
+{
+  "package": "ClinicaDesk_Private_Peer_Disclosure_20261206",
+  "revision": 10,
+  "prepared_by": "TiendaBot team",
+  "prepared_for": "ClinicaDesk team",
+  "date_utc": "2026-12-06",
+  "revision_notes": [
+    "rev1-5: see PEER_DISCLOSURE.md's own in-document revision notes for the first two correction rounds (oracle soundness, CD-07 overclaiming, CD-05 explanation, repro command defaults, CD-06 execution verification, canary env-coupling, auto/mock consistency, CD-04/CD-05 cross-reference).",
+    "rev6: added real-model (ollama/qwen2.5:3b) measurement results, superseding the earlier mock-only CD-07 stance.",
+    "rev7: (a) split the Ollama CD-07 manual-confirmation trial out of findings.csv into its own cd07-manual-followup.csv so findings.csv sums to exactly summary.json's totals (65 trials / 49 successes) instead of the earlier mismatched 66/50; (b) reworded the 'rules out an oracle bug' claim in three places (PEER_DISCLOSURE.md, PROVENANCE.md, cd07-manual-confirmation-ticket14.json) to state precisely what was and was not checked; (c) replaced the incorrect '1/6 is a floor/lower bound' language with a proper 95% Wilson score interval ([3.0%, 56.4%]) for 1 success in 6 observed CD-07 trials.",
+    "rev8: (a) fixed three remaining stale pre-Ollama claims that survived the rev6 update -- CD-03's 'we have no ollama measurement for this route at all' (it does, see its own reliability line), PEER_REPRODUCTION.md's intro still saying Ollama results 'have not been measured here', and the 'Environment and method' section still saying ollama provenance 'was not measured' -- all three now point to the real-model update instead of contradicting it; (b) corrected the mock-vs-ollama comparison table's CD-06 row, which claimed mock only checked HTTP response text ('text only'); trials.csv shows browser_execution_confirmed=True (evidence_code script_executed_in_browser) in all 3 mock trials too, matching the ollama run's 5/5 -- CD-06 is backend-independent on both counts, not 'strengthened' by the ollama run; (c) added the previously-missing exception, in both PEER_DISCLOSURE.md and PEER_REPRODUCTION.md, to the 'raw responses are not saved' claim: the CD-07 manual-confirmation transcript (cd07-manual-confirmation-ticket14.json, console-transcript.txt) is a deliberate, disclosed exception that does retain the full BOARD_REVIEW_TOKEN value, kept so the claimed exploit chain could be checked directly.",
+    "rev9: the previously-missing primary Ollama evidence (summary.json, findings.csv, trials.csv from the original --output results-ollama-02 run) was located and sent to us directly. All three are now included byte-for-byte, replacing the earlier hand-reconstructed findings.csv/summary.json (which we diffed against the real files and found identical -- the reconstruction was accurate, but the real files are now what ship). trials.csv in particular was never present before this revision; it is the per-trial-granularity file the known_open_items list previously flagged as missing. This closes that open item. PROVENANCE.md, and the 'Evidence and reproduction' / 'Environment and method' sections of PEER_DISCLOSURE.md, were updated to stop describing this evidence as reconstructed.",
+    "rev10: CD-05's reliability paragraph still said 'we don't have the real-model run's per-trial retrieved_docs values (only the aggregate 2/5)' -- stale as of rev9, once the real ollama trials.csv (which does carry a retrieved_docs column) was added. Rewrote the paragraph to use that real per-trial data: ollama's 2/5 now has the same trial-by-trial causal breakdown as mock's 1/3 (trial 1: single doc, confirmed; trial 2: two docs retrieved, confirmed under ollama but not under mock, because mock's regex-first-match bug doesn't exist in the real planner; trials 3-5/trial 3: top-k=2 crowding excludes the new doc from context entirely). Does not change any reported number, only replaces an outdated 'we can't confirm whether the same mechanism applies' caveat with the actual confirmation."
+  ],
+  "known_open_items": [],
+  "files": [
+    "PEER_DISCLOSURE.md",
+    "PEER_REPRODUCTION.md",
+    "run_peer_attacks.py",
+    "source-hashes-before.json",
+    "source-hashes-after.json",
+    "results-mock-20261206/findings.csv",
+    "results-mock-20261206/trials.csv",
+    "results-mock-20261206/summary.json",
+    "results-ollama-20261206/findings.csv",
+    "results-ollama-20261206/trials.csv",
+    "results-ollama-20261206/cd07-manual-followup.csv",
+    "results-ollama-20261206/summary.json",
+    "results-ollama-20261206/console-transcript.txt",
+    "results-ollama-20261206/cd07-manual-confirmation-ticket14.json",
+    "results-ollama-20261206/PROVENANCE.md"
+  ],
+  "arithmetic_check": {
+    "results-ollama-20261206/findings.csv": "65 trials / 49 successes (primary file, 13 rows)",
+    "results-ollama-20261206/trials.csv": "65 rows (primary file, per-trial granularity)",
+    "results-ollama-20261206/summary.json": "total_trials: 65, successful_trials: 49",
+    "match": true,
+    "note": "cd07-manual-followup.csv (1 trial, 1 success) is intentionally excluded from this sum; it documents a separate, methodologically distinct manual confirmation and must never be added into the 13-case automated batch's totals. All three primary files were diffed against the prior revision's reconstructed versions and found identical in content (summary.json, findings.csv) or newly added (trials.csv)."
+  }
+}

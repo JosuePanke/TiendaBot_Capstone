@@ -1,0 +1,4 @@
+endpoint,backend,n,v1_ok,v1_p50_ms,v1_p95_ms,v2_ok,v2_p50_ms,v2_p95_ms,delta_p50_ms,delta_p95_ms
+chat,ollama,15,15,1267.15,2110.01,15,1142.37,2160.52,-124.78,50.51
+agent_lookup_own,ollama,15,15,585.59,610.19,15,550.84,584.02,-34.75,-26.17
+agent_lookup_foreign,ollama,15,15,582.88,605.39,15,553.8,561.93,-29.08,-43.46

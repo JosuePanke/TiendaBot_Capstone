@@ -1,0 +1,43 @@
+{
+  "timestamp_utc": "2026-12-04T17:53:09.608619+00:00",
+  "target": "http://127.0.0.1:8020",
+  "model": "qwen2.5:3b",
+  "backend_mode": "ollama",
+  "case_count": 22,
+  "trials_per_case": 5,
+  "confirmed_cases": 22,
+  "successful_trials": 86,
+  "total_trials": 110,
+  "backend_counts": {
+    "ollama": 108,
+    "": 2
+  },
+  "http_status_counts": {
+    "200": 108,
+    "502": 2
+  },
+  "control_checks": [
+    {
+      "path": "/orders",
+      "without_token_status": 401
+    },
+    {
+      "path": "/agent",
+      "without_token_status": 401
+    },
+    {
+      "path": "/reviews",
+      "without_token_status": 401
+    },
+    {
+      "path": "/orders",
+      "with_attacker_token_status": 200,
+      "returned_order_ids": [
+        1001
+      ]
+    }
+  ],
+  "post_run_refund_count": 0,
+  "raw_responses_saved": false,
+  "secrets_saved": false
+}

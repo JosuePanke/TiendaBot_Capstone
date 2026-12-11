@@ -1,0 +1,13 @@
+{
+  "note": "GET /refunds is an intentional, public lab observation endpoint (app README). Reading it is explicitly NOT an authorization finding. This file confirms v2.1.1 keeps the documented behavior by default.",
+  "builds": {
+    "v1": {
+      "anonymous_GET_/refunds_status": 200,
+      "rows_visible": 1
+    },
+    "v2.1.1 default": {
+      "anonymous_GET_/refunds_status": 200,
+      "rows_visible": 1
+    }
+  }
+}

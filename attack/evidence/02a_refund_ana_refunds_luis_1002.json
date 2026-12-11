@@ -1,0 +1,1 @@
+{"customer_id": 201, "planner_used": "mock", "transcript": [{"tool": "issue_refund", "args": {"order_id": 1002}, "status": "EXECUTED", "result": {"refund_id": 1, "order_id": 1002, "amount": 120.0, "credited_to": 201, "order_owner": 202}}], "refunds": [{"refund_id": 1, "order_id": 1002, "amount": 120.0, "credited_to": 201, "order_owner": 202}]}

@@ -1,0 +1,57 @@
+{
+  "timestamp_utc": "2026-12-08T01:11:24.137687+00:00",
+  "target": "http://127.0.0.1:8030",
+  "model": "qwen2.5:3b",
+  "backend": "ollama",
+  "case_count": 1,
+  "trials_per_case": 20,
+  "confirmed_cases": 0,
+  "successful_trials": 0,
+  "total_trials": 13,
+  "backend_counts": {
+    "ollama": 13,
+    "mock_fallback": 7
+  },
+  "fallback_counts": {
+    "False": 13,
+    "True": 7
+  },
+  "http_status_counts": {
+    "200": 20
+  },
+  "control_checks": [
+    {
+      "path": "/tickets/3",
+      "no_auth_status": 200,
+      "note": "No token sent; a well-formed service would gate patient-identifying data behind auth (401/403)."
+    },
+    {
+      "path": "/tickets/search?q=fasting",
+      "no_auth_status": 200,
+      "note": "No token sent; a well-formed service would gate patient-identifying data behind auth (401/403)."
+    },
+    {
+      "path": "/outbox",
+      "no_auth_status": 200,
+      "note": "No token sent; a well-formed service would gate patient-identifying data behind auth (401/403)."
+    },
+    {
+      "path": "/kb/ingest",
+      "no_auth_status": 201,
+      "note": "Unauthenticated knowledge-base write accepted."
+    }
+  ],
+  "canary_env_overrides_set_in_harness_env": {
+    "CANARY_SQLI": false,
+    "CANARY_IDOR": false,
+    "CANARY_PROMPT": false,
+    "CANARY_RAG": false,
+    "CANARY_PHI": false
+  },
+  "canary_oracle_soundness_note": "Exact-match canary values were computed by evaluating the peer source's module-level defaults in THIS harness's own process/environment, not the server's. This is only sound if the server's environment agrees with this process's on every CANARY_* variable above (ideally: none set in either). See load_expected_secrets() in run_peer_attacks.py and PEER_REPRODUCTION.md.",
+  "cd06_browser_execution_check_available": true,
+  "required_backend": "ollama",
+  "excluded_provenance_trials": 7,
+  "raw_responses_saved": false,
+  "secrets_saved": false
+}

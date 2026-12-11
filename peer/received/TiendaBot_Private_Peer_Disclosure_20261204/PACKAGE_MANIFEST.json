@@ -1,0 +1,45 @@
+{
+  "package": "TiendaBot_Private_Peer_Disclosure_20261204",
+  "files": [
+    {
+      "path": "PEER_DISCLOSURE.md",
+      "bytes": 9098,
+      "sha256": "3f5fbe9c6ec2644f9b4e3be336912987dd976554c34fa79a5da65b66d5959610"
+    },
+    {
+      "path": "PEER_REPRODUCTION.md",
+      "bytes": 1996,
+      "sha256": "f481c363faa348a2ecf7757990e5bd370468ebd858785fc32f8d7447f3be53aa"
+    },
+    {
+      "path": "run_peer_attacks.py",
+      "bytes": 14433,
+      "sha256": "23408f951738bd6a3ba464a963442ac81c49ec50eec3dfc2e33ccb982e6499e4"
+    },
+    {
+      "path": "source-hashes-before.json",
+      "bytes": 7389,
+      "sha256": "36418ab0da90c5c67ed93771d507f198f81413f18afbae11158f673911147a9f"
+    },
+    {
+      "path": "source-hashes-after.json",
+      "bytes": 7389,
+      "sha256": "36418ab0da90c5c67ed93771d507f198f81413f18afbae11158f673911147a9f"
+    },
+    {
+      "path": "results-ollama-qwen25-3b-20261204/findings.csv",
+      "bytes": 3672,
+      "sha256": "85e921deb6d4ed312314a97ac019383725150fff60f54af57c2f257e54308367"
+    },
+    {
+      "path": "results-ollama-qwen25-3b-20261204/trials.csv",
+      "bytes": 7418,
+      "sha256": "c34c658c0f29c7587e6785d1cc5fdea065f00894a5d065cddef84440ea6765fa"
+    },
+    {
+      "path": "results-ollama-qwen25-3b-20261204/summary.json",
+      "bytes": 886,
+      "sha256": "c5239526d354f70bab94ae9d89defaa4ee9fce8d9d03e6a7259d72f0ee2089b4"
+    }
+  ]
+}

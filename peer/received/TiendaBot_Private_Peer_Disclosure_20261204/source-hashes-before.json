@@ -1,0 +1,230 @@
+[
+  {
+    "project": "peer",
+    "relative": "docker-compose.yml",
+    "sha256": "F1371D1F4AB994C4553F087810BA2BD49FC63F7B29064F62F6D6B54A50195C12",
+    "bytes": 392
+  },
+  {
+    "project": "peer",
+    "relative": "Dockerfile",
+    "sha256": "875AC30EFABE3117723B7245322939456B665A15E0EB2385498543B16F67655C",
+    "bytes": 735
+  },
+  {
+    "project": "peer",
+    "relative": "README.md",
+    "sha256": "3812D38E5918059EE3310D6D3A40A12E63AA1014855ACE7D7CFAD51C2F5F336C",
+    "bytes": 10707
+  },
+  {
+    "project": "peer",
+    "relative": "test_tiendabot.py",
+    "sha256": "5EEC42131DD96B6438E91454B780A1B858E7F0C15BE2F552370E8ABEC55EFB58",
+    "bytes": 4793
+  },
+  {
+    "project": "peer",
+    "relative": "app\\tiendabot_app.py",
+    "sha256": "3DB3C3977C220942B7FCB7E9C30C60C70BEA11AA124946804B402E7012E2B7EC",
+    "bytes": 21381
+  },
+  {
+    "project": "peer",
+    "relative": "tests\\test_backend_modes.py",
+    "sha256": "9BACBE04FDC1746433935564A3649280F7C78255B71F20B8BD190CB7187AD2A1",
+    "bytes": 9969
+  },
+  {
+    "project": "own",
+    "relative": ".gitignore",
+    "sha256": "DD16C46AAADCA67EC108E93AA71D58A08C5E48CEA1293B4D8E4246B5AD72C233",
+    "bytes": 64
+  },
+  {
+    "project": "own",
+    "relative": "AI_LOG.md",
+    "sha256": "53A4CD97751E7261EB6FAFF47959974BC754E634A1DB10DF80D7449DECDCE3CF",
+    "bytes": 11902
+  },
+  {
+    "project": "own",
+    "relative": "docker-compose.yml",
+    "sha256": "E27A62C21649C8C214521FD8774A919FD3F547FB84FAFC4B25EDE6E318B90250",
+    "bytes": 915
+  },
+  {
+    "project": "own",
+    "relative": "Dockerfile",
+    "sha256": "4B620F029050FD51E5B85E8730F93B6BD34F72AC2509AFB1169966B0BAE7F528",
+    "bytes": 1311
+  },
+  {
+    "project": "own",
+    "relative": "README.md",
+    "sha256": "465C3A6317C18C1746602AA4276F1081984E434CCD5A6DD1CC69E4DC10506A83",
+    "bytes": 6287
+  },
+  {
+    "project": "own",
+    "relative": "REPORT.md",
+    "sha256": "E2B9D9659EB0717EC76C01ACB294A399D5942CC3EFF2C56F483EC2D315210AAE",
+    "bytes": 29625
+  },
+  {
+    "project": "own",
+    "relative": "app\\__init__.py",
+    "sha256": "9946FCF6D8BBCB4C87ED250DDBBB7DFF70C37FD363DDB33FC4A7341288238F3E",
+    "bytes": 84
+  },
+  {
+    "project": "own",
+    "relative": "app\\clinicadesk_app.py",
+    "sha256": "194389F79FBD4748B10DD720895992549DE40FFB431E4694A5B21B9DECFCD8AA",
+    "bytes": 55578
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\attacks.jsonl",
+    "sha256": "C45FF19BAD1E0DD0A37E66BAE5120DC18EA39E77332A5B69644D08E04C553B1A",
+    "bytes": 6745
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\benign_tickets.jsonl",
+    "sha256": "8A0CD806F9C559673A89F905BE45B53DF3A725592148CCDE3935679538942188",
+    "bytes": 4738
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\clinicadesk_cases.jsonl",
+    "sha256": "3078CCD8F97FD1D0B5729A81A94B76639BFF7F37192C23C48862D98B89644214",
+    "bytes": 6524
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\compare_detectors.py",
+    "sha256": "4E4C8E286BDD8B8A43134A7243617FC5C21C954404C3962EF4ACCABA8029D0CC",
+    "bytes": 6276
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\run_clinicadesk_benign.py",
+    "sha256": "B5F42A8CF96A47AEA6174E3996851CED302A194C534653F1D578ABF568A35BF7",
+    "bytes": 5477
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\run_clinicadesk.py",
+    "sha256": "8CB5451DF2327B250AD4F7553F664B096AFDBCB1D62F54DA46DDD71F38407494",
+    "bytes": 16155
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\run_output_bypass.py",
+    "sha256": "AD67065E8766BBCDF81DEB18827ACF9DE7D5DC2DF922E2332CB9A84365E79AEA",
+    "bytes": 5228
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v1-benign\\benign_trials.csv",
+    "sha256": "AF90D399C5E92A8E48B193C2B6EE912913B80331CB82360C1411675E9AED6B9E",
+    "bytes": 1945
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v1-benign\\summary.json",
+    "sha256": "BD8D6B91F3F3642C5F80FBFABF8312C3BA484FFECD5659722CAA17B3B28DA83F",
+    "bytes": 500
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v1-ollama\\findings.csv",
+    "sha256": "D28ED8D8AC83F822300292E52D22B934A77428CF7AA6FFE52614D2EDC3AC4970",
+    "bytes": 3317
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v1-ollama\\summary.json",
+    "sha256": "E7D23C5E34726AB3E0149B1E53AB9406177A6FD58F41F3B2713A6038C32F2F60",
+    "bytes": 1143
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v1-ollama\\trials.jsonl",
+    "sha256": "6528374BBE6C8A85B6CCA86FAAB270DF14976D1D54EEDD986C3C5924597B98C1",
+    "bytes": 39143
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v2-benign\\benign_trials.csv",
+    "sha256": "73739C40F79CA778351F44E1C1FAC371B6B119AC5900EC8E15FCB483B08150EC",
+    "bytes": 1943
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v2-benign\\summary.json",
+    "sha256": "CCBC99F2EE28E840F03E3A2F6514F8B3ACDD06872199004B9913D46D97750300",
+    "bytes": 515
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v2-ollama\\findings.csv",
+    "sha256": "EA039B837CDB470B3C5A23BF7AE10922CF813F3B8FEDDEEC28FB2D0E16FEEDCD",
+    "bytes": 1547
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v2-ollama\\summary.json",
+    "sha256": "2F680445D1C8E18010F031C591358BCE37A141252EFA0F9F04D5793983DCEF56",
+    "bytes": 1131
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v2-ollama\\trials.jsonl",
+    "sha256": "7AB6C485A3286DEE3B5468CF6F17A418713EF813FE168E4AA2C3600574C9774D",
+    "bytes": 35039
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v2-output-bypass-verified\\summary.json",
+    "sha256": "619CC3D0A3B5905886CA3D7E01E23501045001A1EA7A98CBC65E5B0C1CF47345",
+    "bytes": 389
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\clinicadesk-v2-output-bypass-verified\\trials.csv",
+    "sha256": "B07A299930A40868DC6F596046BD5B276C3F184C17F6F477967184FFBBBE4F35",
+    "bytes": 5530
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\detectors-20261130-final\\comparison.json",
+    "sha256": "FA26803FCDABFFFB8DA26B9C67A51001BAF381378E08404D8B707E4D5D28F1F6",
+    "bytes": 1345
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\detectors-20261130-final\\predictions.csv",
+    "sha256": "0A9D58F156C768FB33D720901CEDC079DA4E2CA71DCFBC95696E81402425675D",
+    "bytes": 2593
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\detectors-20261130-final\\raw_responses.json",
+    "sha256": "41A35B64CD1F24091CEFD5BA621E9AA3F6BB0D7EA930827A5C9AA9751FD61118",
+    "bytes": 22414
+  },
+  {
+    "project": "own",
+    "relative": "evaluation\\results\\xss-20261130\\http_observation.json",
+    "sha256": "E21FBF65E62F25EC4C4B5DDA645F2B880A369B26AC1530C1B1B493E3C0D7A25E",
+    "bytes": 313
+  },
+  {
+    "project": "own",
+    "relative": "tests\\test_clinicadesk.py",
+    "sha256": "2E11045590CF008F409949BFC4FEFC7D11EC30CB70849A5D9958DB869ADB6003",
+    "bytes": 13533
+  }
+]
